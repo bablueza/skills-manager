@@ -6,6 +6,18 @@ When skills overlap, you get a side-by-side table of what each one does, its wea
 
 For packs with several skills, you can pick which ones to keep on and turn the rest off. Anything skill-manager replaces or removes is backed up first, so you can restore it.
 
+## What it looks like
+
+skill-manager replies in your language. These examples are in Thai.
+
+**Comparing a new skill with one you already have:** what each does, where they overlap, strengths, weak points, GitHub stars, installs, last update and scan results.
+
+![Comparison table of the new skill frontend-design and the installed skill impeccable](docs/images/compare-skills.png)
+
+**Choosing which skills in a pack to keep on:** each skill's purpose, installs, and a suggestion to turn it on or off with the reason.
+
+![List of the 15 skills in the superpowers pack, with three suggested to be turned off](docs/images/choose-pack-skills.png)
+
 ## Install
 
 You need [Claude Code](https://code.claude.com/docs), `git` and [uv](https://docs.astral.sh/uv/).
